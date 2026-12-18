@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact &amp; Appointments | Royal Stitch Tailor Shop</title>
+    <meta
+      name="description"
+      content="Schedule a tailoring consultation or alteration fitting with Royal Stitch using our online appointment request form."
+    />
+    <meta property="og:title" content="Contact &amp; Appointments | Royal Stitch" />
+    <meta
+      property="og:description"
+      content="Schedule a tailoring consultation or alteration fitting with Royal Stitch using our online appointment request form."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Royal Stitch</a>
+
+        <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+            Dark Mode
+          </button>
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-btn"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <span class="section-kicker">Book a Consultation</span>
+          <h1>Contact &amp; Fitting Appointments</h1>
+          <p class="hero-lead">
+            Submit your tailoring request below to reserve a measurement session,
+            request a price quote, or arrange urgent alterations.
+          </p>
+          <div class="btn-row">
+            <a href="#appointment-form" class="btn btn-primary">Appointment Form</a>
+            <a href="gallery.html" class="btn btn-secondary">Check Services</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <div>
+            <h2>Send an Appointment Request</h2>
+            <form id="appointment-form" novalidate>
+              <div class="form-field">
+                <label for="customer-name">Full Name</label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  placeholder="e.g. Ayesha Khan"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="customer-email">Email Address</label>
+                <input
+                  type="email"
+                  id="customer-email"
+                  name="customerEmail"
+                  placeholder="e.g. ayesha@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="customer-phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="customer-phone"
+                  name="customerPhone"
+                  placeholder="e.g. 0300-1234567"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="service-select">Select Tailoring Service</label>
+                <select id="service-select" name="service" required>
+                  <option value="">-- Choose a service --</option>
+                  <option value="Custom Bespoke Suit">Custom Bespoke Suit</option>
+                  <option value="Men's Tailoring Package">Men's Tailoring Package</option>
+                  <option value="Women's Tailoring & Blazers">Women's Tailoring &amp; Blazers</option>
+                  <option value="Shalwar Kameez Stitching">Shalwar Kameez Stitching</option>
+                  <option value="Clothing Alterations & Refitting">Clothing Alterations &amp; Refitting</option>
+                  <option value="Bespoke Waistcoat & Festive Wear">Bespoke Waistcoat &amp; Festive Wear</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="customer-message">Message &amp; Preferred Date</label>
+                <textarea
+                  id="customer-message"
+                  name="message"
+                  placeholder="Share preferred fitting day, fabric notes, or alteration details..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Request Appointment</button>
+
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div>
+            <div class="editorial-card">
+              <span class="section-kicker">Visit the Shop</span>
+              <h2>Atelier Details &amp; Hours</h2>
+              <p>
+                Walk-ins are welcome for simple alterations, while bespoke suit
+                commissions are best scheduled in advance so our master cutter can reserve
+                a 30-minute consultation.
+              </p>
+
+              <h3>What to Bring for Your Fitting</h3>
+              <ul>
+                <li>Any unstitched fabric, lining, or reference garment you love.</li>
+                <li>Dress shoes you intend to pair with formal trousers.</li>
+                <li>Your target event date so we can confirm turnaround.</li>
+              </ul>
+
+              <h3>Opening Hours</h3>
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Day</th>
+                      <th scope="col">Hours</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Monday – Thursday</td>
+                      <td>10:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                      <td>Friday</td>
+                      <td>2:30 PM – 8:30 PM</td>
+                    </tr>
+                    <tr>
+                      <td>Saturday</td>
+                      <td>10:00 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                      <td>Sunday</td>
+                      <td>Closed</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3>Royal Stitch</h3>
+            <p>
+              Fine bespoke tailoring, Shalwar Kameez stitching, and reliable garment
+              alterations crafted with attention to detail.
+            </p>
+          </div>
+
+          <div>
+            <h3>Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Royal Stitch</a></li>
+              <li><a href="gallery.html">Services &amp; Gallery</a></li>
+              <li><a href="contact.html">Contact &amp; Appointments</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Craft References</h3>
+            <ul class="footer-links">
+              <li><a href="#appointment-form">Appointment Form</a></li>
+              <li>
+                <a
+                  href="https://www.woolmark.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  The Woolmark Fabric Guide
+                </a>
+              </li>
+              <li><a href="gallery.html">Browse Services</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="current-year">2026</span> Royal Stitch Tailor Shop. All rights reserved.</p>
+          <p>Mon–Sat, 10:00 AM – 8:00 PM &middot; Gulberg Atelier</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
