@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Stitch | Bespoke Tailoring &amp; Alterations</title>
+    <meta
+      name="description"
+      content="Responsive tailoring website for Royal Stitch featuring bespoke suits, Shalwar Kameez stitching, alterations, pricing, and appointment booking."
+    />
+    <meta property="og:title" content="Royal Stitch — Tailor Shop" />
+    <meta
+      property="og:description"
+      content="Responsive tailoring website for Royal Stitch featuring bespoke suits, Shalwar Kameez stitching, alterations, pricing, and appointment booking."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Royal Stitch</a>
+
+        <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+            Dark Mode
+          </button>
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-btn"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="section-kicker">Bespoke Atelier &amp; Garment Care</span>
+            <h1>Precision Tailoring for Every Occasion</h1>
+            <p class="hero-lead">
+              Royal Stitch is a neighborhood tailoring house dedicated to clean proportions,
+              durable stitching, and personal fittings. From custom three-piece suits to
+              everyday Shalwar Kameez and delicate garment alterations, every piece is cut
+              and finished to your exact measurements.
+            </p>
+            <div class="btn-row">
+              <a href="gallery.html" class="btn btn-primary">Explore Services</a>
+              <a href="#featured-services" class="btn btn-secondary">Featured Work</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="images/hero-atelier.jpg"
+              alt="Royal Stitch tailoring workbench with charcoal wool suiting fabric, brass shears, and measuring tape"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="featured-services" class="section section-beige">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Signature Craft</span>
+            <h2>Featured Tailoring Services</h2>
+            <p>
+              Explore our most requested stitching categories, crafted with breathable
+              natural fabrics and careful hand-pressing.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="card-image-wrap">
+                <img
+                  src="images/custom-suit.jpg"
+                  alt="Charcoal wool three-piece custom suit mounted on a linen dress form"
+                />
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>Custom Suits</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>10–14 days</span>
+                </div>
+                <h3 class="card-title">Custom Bespoke Suit</h3>
+                <p class="card-description">
+                  Individual paper patterns, structured canvas lapels, and two live fittings
+                  for formal and wedding wear.
+                </p>
+                <div class="card-footer">
+                  <span class="card-price">From PKR 32,000</span>
+                  <a href="gallery.html" class="card-link">View details</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="card-image-wrap">
+                <img
+                  src="images/shalwar-kameez.jpg"
+                  alt="Tailored cream cotton Shalwar Kameez with crisp mandarin collar folded cleanly"
+                />
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>Shalwar Kameez</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>3–5 days</span>
+                </div>
+                <h3 class="card-title">Shalwar Kameez Stitching</h3>
+                <p class="card-description">
+                  Balanced shoulder slope, crisp fused collars, and reinforced side seams for
+                  comfortable daily and festive wear.
+                </p>
+                <div class="card-footer">
+                  <span class="card-price">From PKR 4,500</span>
+                  <a href="gallery.html" class="card-link">View details</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="card-image-wrap">
+                <img
+                  src="images/womens-tailoring.jpg"
+                  alt="Structured black wool women's blazer over an ivory silk blouse on a studio mannequin"
+                />
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>Women's Tailoring</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>7–10 days</span>
+                </div>
+                <h3 class="card-title">Women's Blazers &amp; Formals</h3>
+                <p class="card-description">
+                  Cleanly contoured jackets, silk blouses, and formal outfits shaped to match
+                  your posture and preferred drape.
+                </p>
+                <div class="card-footer">
+                  <span class="card-price">From PKR 18,500</span>
+                  <a href="gallery.html" class="card-link">View details</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="btn-row">
+            <a href="gallery.html" class="btn btn-primary">Browse All Services &amp; Prices</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="fitting-process" class="section">
+        <div class="container two-col">
+          <div>
+            <span class="section-kicker">How We Work</span>
+            <h2>Three Simple Steps to a Clean Fit</h2>
+            <p>
+              Whether you bring your own cloth or select suiting fabric at our counter, our
+              fitting process keeps measurements accurate and turnaround predictable.
+            </p>
+            <ol>
+              <li>
+                <strong>Consultation &amp; Measurement:</strong> Choose your collar, cuff,
+                pocket, and lining details while we record 18 body measurements.
+              </li>
+              <li>
+                <strong>Basted First Fitting:</strong> Try on your garment mid-stitch so we
+                can refine sleeve pitch, chest drape, and trouser break.
+              </li>
+              <li>
+                <strong>Final Press &amp; Collection:</strong> Collect your steam-pressed
+                garment on hangers with complimentary minor adjustments for 30 days.
+              </li>
+            </ol>
+            <div class="btn-row">
+              <a href="contact.html" class="btn btn-secondary">Book a Fitting</a>
+            </div>
+          </div>
+
+          <div>
+            <h3>Standard Turnaround Schedule</h3>
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Service</th>
+                    <th scope="col">Starting Price</th>
+                    <th scope="col">Lead Time</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Clothing Alterations</td>
+                    <td>PKR 1,800</td>
+                    <td>24–48 hours</td>
+                  </tr>
+                  <tr>
+                    <td>Shalwar Kameez</td>
+                    <td>PKR 4,500</td>
+                    <td>3–5 days</td>
+                  </tr>
+                  <tr>
+                    <td>Men's Shirt &amp; Trouser</td>
+                    <td>PKR 8,500</td>
+                    <td>5–7 days</td>
+                  </tr>
+                  <tr>
+                    <td>Women's Blazer</td>
+                    <td>PKR 18,500</td>
+                    <td>7–10 days</td>
+                  </tr>
+                  <tr>
+                    <td>Custom Three-Piece Suit</td>
+                    <td>PKR 32,000</td>
+                    <td>10–14 days</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3>Royal Stitch</h3>
+            <p>
+              Fine bespoke tailoring, Shalwar Kameez stitching, and reliable garment
+              alterations crafted with attention to detail.
+            </p>
+          </div>
+
+          <div>
+            <h3>Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Royal Stitch</a></li>
+              <li><a href="gallery.html">Services &amp; Gallery</a></li>
+              <li><a href="contact.html">Contact &amp; Appointments</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Craft References</h3>
+            <ul class="footer-links">
+              <li><a href="#hero">Back to top</a></li>
+              <li>
+                <a
+                  href="https://www.woolmark.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  The Woolmark Fabric Guide
+                </a>
+              </li>
+              <li><a href="contact.html">Book a Fitting</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="current-year">2026</span> Royal Stitch Tailor Shop. All rights reserved.</p>
+          <p>Mon–Sat, 10:00 AM – 8:00 PM &middot; Gulberg Atelier</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
