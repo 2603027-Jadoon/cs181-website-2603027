@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services &amp; Gallery | Royal Stitch Tailor Shop</title>
+    <meta
+      name="description"
+      content="Browse Royal Stitch tailoring services including custom suits, men's and women's tailoring, Shalwar Kameez stitching, and clothing alterations."
+    />
+    <meta property="og:title" content="Services &amp; Gallery | Royal Stitch" />
+    <meta
+      property="og:description"
+      content="Browse Royal Stitch tailoring services including custom suits, men's and women's tailoring, Shalwar Kameez stitching, and clothing alterations."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Royal Stitch</a>
+
+        <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+            Dark Mode
+          </button>
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-btn"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <span class="section-kicker">Tailoring Catalog</span>
+          <h1>Tailoring Services &amp; Price Guide</h1>
+          <p class="hero-lead">
+            Filter our tailoring services by category or search by garment type to view
+            specifications, pricing, and completion times.
+          </p>
+          <div class="btn-row">
+            <a href="#service-catalog" class="btn btn-secondary">Jump to Catalog</a>
+            <a href="contact.html" class="btn btn-primary">Request Appointment</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="service-catalog" class="section">
+        <div class="container">
+          <div class="filter-toolbar" role="region" aria-label="Filter tailoring services">
+            <div class="search-group">
+              <label for="service-search">Search Services</label>
+              <input
+                type="search"
+                id="service-search"
+                placeholder="Search suits, Shalwar Kameez, alterations..."
+              />
+            </div>
+
+            <div class="filter-buttons" role="group" aria-label="Category filters">
+              <button type="button" class="filter-btn active" data-category="All">All</button>
+              <button type="button" class="filter-btn" data-category="Custom Suits">
+                Custom Suits
+              </button>
+              <button type="button" class="filter-btn" data-category="Men's Tailoring">
+                Men's Tailoring
+              </button>
+              <button type="button" class="filter-btn" data-category="Women's Tailoring">
+                Women's Tailoring
+              </button>
+              <button type="button" class="filter-btn" data-category="Shalwar Kameez">
+                Shalwar Kameez
+              </button>
+              <button type="button" class="filter-btn" data-category="Alterations">
+                Alterations
+              </button>
+            </div>
+          </div>
+
+          <p id="results-count" class="results-summary" aria-live="polite">
+            Loading tailoring services...
+          </p>
+
+          <div id="services-grid" class="services-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-beige">
+        <div class="container two-col">
+          <div>
+            <span class="section-kicker">Fabric &amp; Care Notes</span>
+            <h2>Preparing Your Cloth for Stitching</h2>
+            <p>
+              To help your finished garment maintain its proportions after laundry, we
+              recommend a few quick preparation steps before dropping off unstitched fabric.
+            </p>
+            <ul>
+              <li>Pre-shrink pure cotton and lawn fabrics before cutting Shalwar Kameez sets.</li>
+              <li>Bring the dress shoes you plan to wear so trouser hems break cleanly.</li>
+              <li>Allow an extra half-meter of cloth for matched stripes or check patterns.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Alteration Rate Reference</h3>
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Alteration Type</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Turnaround</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Trouser Hemming</td>
+                    <td>PKR 900</td>
+                    <td>Same day</td>
+                  </tr>
+                  <tr>
+                    <td>Shirt Sleeve Shortening</td>
+                    <td>PKR 1,200</td>
+                    <td>24 hours</td>
+                  </tr>
+                  <tr>
+                    <td>Jacket Waist Tapering</td>
+                    <td>PKR 2,400</td>
+                    <td>48 hours</td>
+                  </tr>
+                  <tr>
+                    <td>Zipper Replacement</td>
+                    <td>PKR 1,100</td>
+                    <td>24 hours</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3>Royal Stitch</h3>
+            <p>
+              Fine bespoke tailoring, Shalwar Kameez stitching, and reliable garment
+              alterations crafted with attention to detail.
+            </p>
+          </div>
+
+          <div>
+            <h3>Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Royal Stitch</a></li>
+              <li><a href="gallery.html">Services &amp; Gallery</a></li>
+              <li><a href="contact.html">Contact &amp; Appointments</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Craft References</h3>
+            <ul class="footer-links">
+              <li><a href="#service-catalog">Filter Services</a></li>
+              <li>
+                <a
+                  href="https://www.woolmark.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  The Woolmark Fabric Guide
+                </a>
+              </li>
+              <li><a href="contact.html">Book a Fitting</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="current-year">2026</span> Royal Stitch Tailor Shop. All rights reserved.</p>
+          <p>Mon–Sat, 10:00 AM – 8:00 PM &middot; Gulberg Atelier</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
