@@ -1,0 +1,68 @@
+[
+  {
+    "id": "custom-three-piece-suit",
+    "name": "Custom Bespoke Suit",
+    "category": "Custom Suits",
+    "price": 32000,
+    "priceLabel": "PKR 32,000",
+    "turnaround": "10–14 days",
+    "image": "images/custom-suit.jpg",
+    "alt": "Bespoke charcoal wool three-piece suit displayed on a linen tailor form",
+    "description": "Hand-canvassed two-piece or three-piece suit cut from your personal pattern with two fitting sessions and hand-finished lapels."
+  },
+  {
+    "id": "mens-formal-shirts-trousers",
+    "name": "Men's Tailoring Package",
+    "category": "Men's Tailoring",
+    "price": 8500,
+    "priceLabel": "PKR 8,500",
+    "turnaround": "5–7 days",
+    "image": "images/mens-tailoring.jpg",
+    "alt": "Tailored white cotton dress shirts and charcoal and sand wool trousers on walnut hangers",
+    "description": "Precision-measured dress shirts and pleated or flat-front formal trousers stitched in breathable Egyptian cotton and fine wool blends."
+  },
+  {
+    "id": "womens-structured-blazer",
+    "name": "Women's Tailoring & Blazers",
+    "category": "Women's Tailoring",
+    "price": 18500,
+    "priceLabel": "PKR 18,500",
+    "turnaround": "7–10 days",
+    "image": "images/womens-tailoring.jpg",
+    "alt": "Tailored black wool women's blazer over an ivory silk blouse on a wooden mannequin",
+    "description": "Structured women's blazers, formal co-ords, and bespoke silk dresses shaped for balanced posture, clean drape, and lasting comfort."
+  },
+  {
+    "id": "classic-shalwar-kameez",
+    "name": "Shalwar Kameez Stitching",
+    "category": "Shalwar Kameez",
+    "price": 4500,
+    "priceLabel": "PKR 4,500",
+    "turnaround": "3–5 days",
+    "image": "images/shalwar-kameez.jpg",
+    "alt": "Finely stitched cream cotton Shalwar Kameez with crisp mandarin collar folded on limestone",
+    "description": "Traditional and contemporary Shalwar Kameez stitching featuring stiffened collars, neat plackets, reinforced seams, and custom pocket detailing."
+  },
+  {
+    "id": "precision-alterations",
+    "name": "Clothing Alterations & Refitting",
+    "category": "Alterations",
+    "price": 1800,
+    "priceLabel": "PKR 1,800",
+    "turnaround": "24–48 hours",
+    "image": "images/alterations.jpg",
+    "alt": "Master tailor pinning and marking a black wool jacket lapel with white chalk",
+    "description": "Jacket sleeve shortening, trouser hemming, waist tapering, and delicate garment resizing completed with invisible stitch work."
+  },
+  {
+    "id": "bespoke-waistcoat-atelier",
+    "name": "Bespoke Waistcoat & Festive Wear",
+    "category": "Custom Suits",
+    "price": 14000,
+    "priceLabel": "PKR 14,000",
+    "turnaround": "7 days",
+    "image": "images/hero-atelier.jpg",
+    "alt": "Charcoal suiting cloth beside brass tailor shears, chalk, and measuring tape on an atelier table",
+    "description": "Tailored waistcoats, prince coats, and ceremonial attire crafted with custom horn buttons, silk linings, and hand-basted structure."
+  }
+]
