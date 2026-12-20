@@ -64,7 +64,7 @@ cs181-website-2603027/
 ![Royal Stitch Desktop Screenshot](images/screenshot-desktop.png)
 
 ### Mobile View (`360px`)
-![Royal Stitch Mobile Screenshot](images/screenshot-mobile.png)
+![Royal Stitch Mobile Screenshot](images/screenshot-mobile.jpg)
 
 ---
 
