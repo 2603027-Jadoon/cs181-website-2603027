@@ -59,13 +59,12 @@ cs181-website-2603027/
 
 ## Screenshots
 
-*(Capture screenshots of your finished website in a browser before submitting and place them in `images/screenshot-desktop.png` and `images/screenshot-mobile.png`.)*
 
 ### Desktop View (`1440px`)
-`![Royal Stitch Desktop Screenshot](images/screenshot-desktop.png)`
+![Royal Stitch Desktop Screenshot](images/screenshot-desktop.png)
 
 ### Mobile View (`360px`)
-`![Royal Stitch Mobile Screenshot](images/screenshot-mobile.png)`
+![Royal Stitch Mobile Screenshot](images/screenshot-mobile.png)
 
 ---
 
@@ -87,37 +86,3 @@ cs181-website-2603027/
 
 ---
 
-## Git & GitHub Workflow Guide (For Submission)
-
-To build an authentic multi-day Git history with at least 20 meaningful commits and a feature branch Pull Request:
-
-1. **Initialize repository on Day 1:**
-   ```bash
-   git init
-   git branch -M main
-   git remote add origin https://github.com/2603027-jadoon/cs181-website-2603027.git
-   ```
-2. **Stage and commit progressively across 5+ days** (never upload everything in one commit):
-   - *Day 1:* Create folder structure + `index.html` skeleton -> `git commit -m "Initialize project folder structure and index.html"` -> add `about.html` -> `git commit -m "Add semantic structure for about.html"` -> add `gallery.html` -> `git commit -m "Add gallery page layout and filter controls"` -> add `contact.html` -> `git commit -m "Add appointment form markup in contact.html"`.
-   - *Day 2:* Add `css/style.css` base tokens & typography -> commit -> add sticky header & Flexbox nav -> commit -> add Grid cards & tables -> commit -> add mobile-first breakpoints (`640px`, `960px`) -> commit.
-   - *Day 3:* Add images to `images/` -> commit -> add `data/items.json` -> commit -> wire `initThemeToggle` & `initMobileMenu` in `js/app.js` -> commit -> wire `initCurrentYear` & `initActiveNavLink` -> commit.
-   - *Day 4:* Implement `fetch('data/items.json')` in `js/app.js` -> commit -> add live search & category filter logic -> commit -> add contact form validation & accessible feedback -> commit -> refine dark mode contrast -> commit.
-   - *Day 5 (Feature Branch + Pull Request for Bonus Marks):*
-     ```bash
-     git checkout -b feature/polish-and-docs
-     # Update README.md, verify W3C HTML & 360px layout, add screenshots
-     git add README.md
-     git commit -m "Add complete README with lecture mapping and credits"
-     git push -u origin feature/polish-and-docs
-     ```
-     Open a **Pull Request** on GitHub from `feature/polish-and-docs` into `main`, review the diff, and click **Merge pull request**.
-
----
-
-## Deploying to GitHub Pages
-
-1. Push your `main` branch (including `index.html`, `about.html`, `gallery.html`, `contact.html`, `css/`, `js/`, `data/`, and `images/`) to your public GitHub repository `cs181-website-2603027`.
-2. Open your repository on GitHub and click **Settings** -> **Pages**.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
-5. Wait 1–2 minutes and open your published site at `https://2603027-jadoon.github.io/cs181-website-2603027/`.
