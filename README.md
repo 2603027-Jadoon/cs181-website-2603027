@@ -43,17 +43,14 @@ cs181-website-2603027/
 
 ---
 
-## Implemented Features & Lecture Week Mapping
+## Features Implemented
 
-| Feature | Implementation Detail | Lecture Week |
-| :--- | :--- | :--- |
-| Semantic HTML5 Multi-Page Structure | Four linked pages (`index.html`, `about.html`, `gallery.html`, `contact.html`) using `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>`, one `<h1>` per page, lists, and `<table>` elements | Weeks 2–3 (HTML5 & Semantics) |
-| Accessible Forms & Links | Five-field appointment form with `<label for="...">`, internal `#id` section jumps, and external link (`rel="noopener noreferrer"`) | Week 4 (HTML Forms & Navigation) |
-| External CSS & Selectors | Single `css/style.css` using element, class, ID, grouping, descendant/child, attribute, pseudo-class, pseudo-element, and LVHA link selectors | Week 5 (CSS Selectors & Box Model) |
-| Theme Tokens, Flexbox & CSS Grid | `:root` CSS variables, `body.dark` theme variables, sticky header with Flexbox navigation, CSS Grid service catalog, and Google Fonts (`Cormorant Garamond` + `Plus Jakarta Sans`) | Weeks 6–7 (Layouts, Flexbox & Grid) |
-| Mobile-First Responsive Design | Base mobile styling tested down to `360px` without horizontal overflow, plus `640px` and `960px` breakpoints | Week 8 (Responsive Web Design) |
-| Modern JavaScript & DOM/BOM | `const`/`let` only, strict equality (`===`), arrow functions, template literals, `classList.toggle()` mobile menu, `localStorage` dark mode, and BOM (`new Date().getFullYear()`, `window.location`) | Weeks 9–10 (JavaScript, DOM & BOM) |
-| Async JSON Fetch, Filtering & Validation | `fetch('data/items.json')` inside `async/await` + `try/catch`, dynamic `createElement`/`textContent`/`append` card rendering, `filter()`/`map()` search & category filters, and `submit` form validation with `preventDefault()` | Weeks 11–12 (Events, JSON & Fetch API) |
+- **Weeks 2–3 (HTML5):** Four linked pages (`index.html`, `about.html`, `gallery.html`, `contact.html`) with header, nav, main, section, footer, lists, and tables.
+- **Week 4 (Forms & Links):** Appointment form with labels, `#id` section links, and external link.
+- **Weeks 5–7 (CSS & Layout):** External `css/style.css` with selectors, `:root` colors, Flexbox navbar, and CSS Grid service cards.
+- **Week 8 (Responsive Design):** Mobile-first layout working at `360px` with `640px` and `960px` breakpoints.
+- **Weeks 9–10 (JavaScript & DOM/BOM):** Mobile menu toggle, dark mode saved in `localStorage`, and current year in footer.
+- **Weeks 11–12 (JSON & Validation):** Service cards loaded from `data/items.json`, search/category filters, and contact form validation.
 
 ---
 
