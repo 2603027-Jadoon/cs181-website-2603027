@@ -2,7 +2,7 @@
 
 - **Student Name:** Muhammad Mubashir Jadoon
 - **Roll Number:** `2603027`
-- **Section:** *[Replace with your CS-181 Section, e.g., A / B]*
+- **Section:** A
 - **Course:** CS-181 Application of ICT — Assignment 3
 - **Website Topic:** Royal Stitch — Tailor Shop Website
 - **Live Website (GitHub Pages):** `https://2603027-jadoon.github.io/cs181-website-2603027/`
